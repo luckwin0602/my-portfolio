@@ -5,15 +5,15 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
 const About = () => {
-  const text = `Passionate about clean architecture
-    I build scalable, high-performance solutions
-    from prototype to production`;
-  const aboutText = `Obsessed with building fast, intuitive apps—from pixel-perfect React UIs to bulletproof serverless backends. Every line of code is a promise: quality that users feel.
-  When I’m not shipping:
-⚡️ Open-sourcing my latest experiment (or hacking on yours)
-🎥 Teaching devs on Twitch/YouTube—because rising tides lift all ships
-🧗 Rock climbing (problem-solving with real stakes)
-🎸 Strumming chords while CI pipelines pass (multitasking at its finest)`;
+  const text = `Driven by curiosity.
+  Inspired by innovation.`;
+  const aboutText = `I'm passionate about building modern web applications that combine creativity, functionality, and performance. From designing responsive user interfaces to developing powerful backend systems,I enjoy turning ideas into meaningful digital solutions.
+   When I'm not coding:
+💡 Exploring new technologies and development tools.
+🚀 Building creative projects and experimenting with new ideas.
+💻 Improving my skills through hands-on learning.
+🌐 Exploring innovative ways to solve real-world problems.
+✨ Turning challenges into opportunities to grow.`;
   const imgRef = useRef(null);
   useGSAP(() => {
     gsap.to("#about", {
@@ -41,7 +41,7 @@ const About = () => {
   return (
     <section id="about" className="min-h-screen bg-black rounded-b-4xl">
       <AnimatedHeaderSection
-        subTitle={"Cod with purpose, Built to scale"}
+        subTitle={"Discover my journey"}
         title={"About"}
         text={text}
         textColor={"text-white"}
@@ -50,11 +50,19 @@ const About = () => {
       <div className="flex flex-col items-center justify-between gap-16 px-10 pb-16 text-xl font-light tracking-wide lg:flex-row md:text-2xl lg:text-3xl text-white/60">
         <img
           ref={imgRef}
-          src="images/man.jpg"
+          src="images/me.jpeg"
           alt="man"
           className="w-md rounded-3xl"
         />
+        <div className="flex flex-col w-full">
         <AnimatedTextLines text={aboutText} className={"w-full"} />
+        <button 
+          onClick={() => window.open("https://drive.google.com/file/d/1vl4sP6UMmhu4Kj8Xqj3JM2GNOcVOPCBr/view?usp=sharing", "_blank")}
+          className="px-4 py-2 mt-6 text-sm font-medium text-black bg-white rounded-md hover:bg-gray-200 transition-colors duration-300 w-fit"
+>
+          Download Resume
+        </button>
+      </div>
       </div>
     </section>
   );

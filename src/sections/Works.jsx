@@ -10,9 +10,8 @@ const Works = () => {
   const previewRef = useRef(null);
 
   const [currentIndex, setCurrentIndex] = useState(null);
-  const text = `Featured projects that have been meticulously
-    crafted with passion to drive
-    results and impact.`;
+  const text = `A journey of learning and growth through hands-on industry experience, 
+  real-world projects, and practical skill development.`;
 
   const mouse = useRef({ x: 0, y: 0 });
   const moveX = useRef(null);
@@ -103,7 +102,7 @@ const Works = () => {
     <section id="work" className="flex flex-col min-h-screen">
       <AnimatedHeaderSection
         subTitle={"Logic meets Aesthetics, Seamlessly"}
-        title={"Works"}
+        title={"Internships"}
         text={text}
         textColor={"text-black"}
         withScrollTrigger={true}

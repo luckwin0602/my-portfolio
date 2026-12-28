@@ -2,9 +2,10 @@ import React, { useEffect, useRef, useState } from "react";
 import { socials } from "../constants";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import { Link } from "react-scroll";
+import { useLenis } from "lenis/react";
 
 const Navbar = () => {
+  const lenis = useLenis();
   const navRef = useRef(null);
   const linksRef = useRef([]);
   const contactRef = useRef(null);
@@ -101,23 +102,36 @@ const Navbar = () => {
         ref={navRef}
         className="fixed z-50 flex flex-col justify-between w-full h-full px-10 uppercase bg-black text-white/80 py-28 gap-y-10 md:w-1/2 md:left-1/2"
       >
-        <div className="flex flex-col text-5xl gap-y-2 md:text-6xl lg:text-8xl">
-          {["home", "services", "about", "work", "contact"].map(
-            (section, index) => (
-              <div key={index} ref={(el) => (linksRef.current[index] = el)}>
-                <Link
-                  className="transition-all duration-300 cursor-pointer hover:text-white"
-                  to={`${section}`}
-                  smooth
-                  offset={0}
-                  duration={2000}
-                >
-                  {section}
-                </Link>
-              </div>
-            )
-          )}
-        </div>
+        
+        <div className="flex flex-col text-5xl gap-y-2 md:text-6xl lg:text-8xl font-serif">
+         {[
+  { name: "Home", id: "home" },
+  { name: "About", id: "about" },
+  { name: "Skills", id: "services" },
+  { name: "Internships", id: "work" },
+  { name: "Projects", id: "projects" },
+  { name: "Certifications", id: "certifications" },
+  { name: "Contact", id: "contact" },
+].map((item, index) => (
+  <div key={index} ref={(el) => (linksRef.current[index] = el)}>
+    <button
+      onClick={() => {
+        lenis?.scrollTo(`#${item.id}`, {
+          duration: 1.5,
+          offset: 0,
+        });
+
+        setIsOpen(false);
+        tl.current.reverse();
+        iconTl.current.reverse();
+      }}
+      className="text-left transition-all duration-300 cursor-pointer hover:text-white"
+    >
+      {item.name}
+    </button>
+  </div>
+))}
+</div>
         <div
           ref={contactRef}
           className="flex flex-col flex-wrap justify-between gap-8 md:flex-row"
@@ -125,7 +139,7 @@ const Navbar = () => {
           <div className="font-light">
             <p className="tracking-wider text-white/50">E-mail</p>
             <p className="text-xl tracking-widest lowercase text-pretty">
-              JohnDoe@gmail.com
+              luckwin676@gmail.com
             </p>
           </div>
           <div className="font-light">

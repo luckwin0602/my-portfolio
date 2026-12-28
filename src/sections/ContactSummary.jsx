@@ -6,18 +6,16 @@ import gsap from "gsap";
 const ContactSummary = () => {
   const containerRef = useRef(null);
   const items = [
+    "Creativity",
+    "Problem-Solving",
     "Innovation",
-    "Precision",
-    "Trust",
-    "Collaboration",
-    "Excellence",
+    "Continuous learning",
   ];
   const items2 = [
-    "contact us",
-    "contact us",
-    "contact us",
-    "contact us",
-    "contact us",
+    "Let's Connect",
+    "Let's Connect",
+    "Let's Connect",
+    "Let's Connect",
   ];
 
   useGSAP(() => {
@@ -41,10 +39,10 @@ const ContactSummary = () => {
       <Marquee items={items} />
       <div className="overflow-hidden font-light text-center contact-text-responsive">
         <p>
-          “ Let’s build a <br />
-          <span className="font-normal">memorable</span> &{" "}
-          <span className="italic">inspiring</span> <br />
-          web application <span className="text-gold">together</span> “
+          “ Have an idea?<br />
+          <span className="font-normal">Let's bring</span> {" "}
+          <span className="italic">it to life</span> <br />
+          with <span className="text-gold">technology</span> “
         </p>
       </div>
       <Marquee

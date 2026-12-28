@@ -1,78 +1,97 @@
 // index.js
 export const servicesData = [
   {
-    title: "FullStack Development",
+    title: "Frontend Development",
     description:
-      "Your business deserves a fast, secure, and future-proof digital foundation. I develop custom web apps with clean architecture, optimized databases, and seamless integrations—ensuring reliability at every layer.",
+      "Creating responsive, interactive, and user-friendly web interfaces using modern frontend technologies with a focus on clean design and seamless user experience.",
     items: [
       {
-        title: "Backend Engineering",
-        description: "(REST/GraphQL APIs, Microservices, Auth Systems)",
+        title: "HTML",
+        description: "(Building structured and semantic web page layouts using modern HTML5 elements.",
       },
       {
-        title: "Frontend Excellence",
-        description: "(React, Vue, TypeScript, Interactive UI/UX)",
+        title: "Java Script",
+        description: "(Creating interactive web features and dynamic functionality to enhance user experience.)",
       },
       {
-        title: "Database Design",
-        description: "(SQL/NoSQL Optimization, Scalable Structures)",
+        title: "Responsive Design",
+        description: "(Designing adaptable websites that provide seamless experiences across mobile, tablet, and desktop devices.)",
       },
     ],
   },
   {
-    title: "DevOps & Cloud Solutions",
+    title: "Backend Development",
     description:
-      "Deploying software shouldn't be a gamble. I automate infrastructure, enforce security, and leverage cloud platforms (AWS/Azure) to keep your app running smoothly—24/7, at any scale.",
+      "Developing efficient server-side applications, managing databases, and building secure APIs to power seamless web experiences.",
     items: [
       {
-        title: "CI/CD Pipelines",
-        description: "(GitHub Actions, Docker, Kubernetes)",
+        title: "Python",
+        description: "(Backend Development, Data Processing)",
       },
       {
-        title: "Server Management ",
-        description: "(Linux, Nginx, Load Balancing)",
+        title: "Flask",
+        description: "(Building lightweight web applications and REST APIs using the Flask framework.)",
       },
       {
-        title: "Performance Tuning",
-        description: "(Caching, Compression, Lighthouse 90+ Scores)",
+        title: "Node.js",
+        description: "(Building scalable server-side applications and REST APIs.)",
       },
     ],
   },
   {
-    title: "Security & Optimization",
+    title: "AI & Integration",
     description:
-      "Slow or hacked apps destroy trust. I harden security (XSS/SQLI protection, OAuth) and optimize bottlenecks so your app stays fast, safe, and scalable as you grow.",
+      "Integrating AI technologies and APIs to build intelligent applications and enhance digital experiences.",
     items: [
       {
-        title: "Code Audits",
-        description: "(Refactoring, Tech Debt Cleanup)",
+        title: "Generative AI",
+        description: "(Exploring AI models to generate intelligent responses and automate tasks.)",
       },
       {
-        title: "Pen Testing",
-        description: "(Vulnerability Assessments)",
+        title: "Groq API",
+        description: "(Integrating Groq API to power AI-driven features with fast response generation.)",
       },
       {
-        title: "SEO Tech Stack",
-        description: "(SSR, Metadata, Structured Data)",
+        title: "AI Application Development",
+        description: "(Building smart applications by combining AI models with modern web technologies.)",
       },
     ],
   },
   {
-    title: "Web & Mobile Apps",
+    title: "Data Science",
     description:
-      "A clunky interface can sink even the best ideas. I craft responsive, pixel perfect web and mobile apps (React Native/Flutter) that users love—bridging design and functionality seamlessly.",
+      "Exploring data-driven techniques to analyze information, discover meaningful insights, and solve real-world problems using data science concepts.",
     items: [
       {
-        title: "Cross-Platform Apps",
-        description: "(Single codebase for iOS/Android/Web)",
+        title: "Data Analysis",
+        description: "(Analyzing datasets to identify patterns and insights.)",
       },
       {
-        title: "PWAs",
-        description: "(Offline mode, Push Notifications)",
+        title: "Data Visualization",
+        description: "(Presenting data using charts and graphs.)",
       },
       {
-        title: "E-Commerce",
-        description: "(Checkout flows, Payment Gateways, Inventory APIs)",
+        title: "Data Preprocessing ",
+        description: "(Cleaning and preparing data for analysis.)",
+      },
+    ],
+  },
+  {
+    title: "Tools & Platforms",
+    description:
+      "Using modern development tools and platforms for coding, version control, and application deployment.",
+    items: [
+      {
+        title: "Git & GitHub",
+        description: "(Managing source code, tracking changes, and collaborating on development projects.)",
+      },
+      {
+        title: "Netlify ",
+        description: "(Deploying and hosting responsive frontend applications with ease.)",
+      },
+      {
+        title: "Render",
+        description: "(Deploying and hosting backend services and full-stack applications.)",
       },
     ],
   },
@@ -80,102 +99,134 @@ export const servicesData = [
 export const projects = [
   {
     id: 1,
-    name: "Mobile Accessories E-commerce",
+    name: "Web Development - Agile Infotech",
     description:
-      "An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.",
+      "Gained hands-on experience in web development by building a responsive landing page using HTML, CSS, and JavaScript. Improved my frontend development skills, explored responsive layouts, and learned practical debugging techniques.",
     href: "",
-    image: "/assets/projects/mobile-accessories-store.jpg",
+    image: "/assets/projects/Agile internship.png",
     bgImage: "/assets/backgrounds/blanket.jpg",
     frameworks: [
-      { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Node.js" },
-      { id: 4, name: "MongoDB" },
-      { id: 5, name: "Tailwind CSS" },
+      { id: 1, name: "HTML" },
+      { id: 2, name: "CSS" },
+      { id: 3, name: "JavaScript" },
     ],
   },
   {
     id: 2,
-    name: "Plant Shop E-commerce",
+    name: "Web Development Intern - JClick Solutions",
     description:
-      "An online store specializing in rare and decorative plants with a clean, user-friendly interface.",
+      "Gained practical exposure to web development, focusing on creating responsive layouts, developing frontend components, and improving website design and usability using modern web technologies.",
     href: "",
-    image: "/assets/projects/plant-shop.jpg",
+    image: "/assets/projects/J Click internship.png",
     bgImage: "/assets/backgrounds/curtains.jpg",
     frameworks: [
-      { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Stripe API" },
-      { id: 4, name: "Tailwind CSS" },
+      { id: 1, name: "Frontend Development" },
+      { id: 2, name: "JavaScript Programming" },
+      { id: 3, name: "Website Development" },
+      { id: 4, name: "Responsive Design" },
     ],
   },
   {
     id: 3,
-    name: "Apple Tech Marketplace",
+    name: "AI Fullstack Development - Zyntics, Parvathipuram",
     description:
-      "An e-commerce platform for Apple products and accessories with deals and category filtering.",
+      "Gained hands-on experience in AI full-stack development by working with modern web technologies, integrating AI services, and developing responsive web applications. Improved practical skills in frontend development, backend integration, and application implementation.",
     href: "",
-    image: "/assets/projects/apple-tech-store.jpg",
+    image: "/assets/projects/zyntics internship.jpeg",
     bgImage: "/assets/backgrounds/map.jpg",
     frameworks: [
-      { id: 1, name: "Blazor" },
-      { id: 2, name: "ASP.NET Core" },
-      { id: 3, name: "SQL Server" },
+      { id: 1, name: "AI System Development" },
+      { id: 2, name: "AI Integration" },
+      { id: 3, name: "AI Workflow" },
       { id: 4, name: "Bootstrap" },
     ],
   },
   {
     id: 4,
-    name: "Electronics & Gadgets Store",
+    name: "Data Science - Edutantr,Banglore",
     description:
-      "A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.",
+      "Gained practical knowledge in Data Science through hands-on training, exploring data analysis, data preprocessing, visualization, and machine learning concepts. Developed an understanding of how data-driven techniques are used to solve real-world problems.",
     href: "",
-    image: "/assets/projects/electronics-store.jpg",
+    image: "/assets/projects/edutantr internship .jpeg",
     bgImage: "/assets/backgrounds/poster.jpg",
     frameworks: [
-      { id: 1, name: "Vue.js" },
-      { id: 2, name: "Laravel" },
-      { id: 3, name: "MySQL" },
-      { id: 4, name: "SCSS" },
+      { id: 1, name: "Data Analysis" },
+      { id: 2, name: "Exploratory Data Analysis (EDA)" },
+      { id: 3, name: "Data Visualization" },
+      { id: 4, name: "Machine Learning" },
     ],
-  },
+  },  
+];
+export const socials = [
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/luckwin-rajisha-s/ " },
+  { name: "GitHub", href: "https://github.com/luckwin0602" },
+];
+
+export const certificates = [
   {
-    id: 5,
-    name: "Home Decor Marketplace",
-    description:
-      "A curated collection of designer home decor items, including furniture and artisan vases.",
-    href: "",
-    image: "/assets/projects/home-decor-store.jpg",
+    id: 1,
+    name: "AI Agents with LLMs - JClick Solutions, Nagercoil",
+    image: "/assets/certificates/agentic ai .jpeg",
     bgImage: "/assets/backgrounds/table.jpg",
     frameworks: [
-      { id: 1, name: "Angular" },
-      { id: 2, name: "Firebase" },
-      { id: 3, name: "GraphQL" },
-      { id: 4, name: "Material UI" },
+      { id: 1, name: "Groq API Integration" },
+      { id: 2, name: "Prompt Engineering" },
+      { id: 3, name: "Large Language Models (LLMs)" },
+      { id: 4, name: "AI-Powered Automation" },
     ],
   },
   {
-    id: 6,
-    name: "Digital Game Store",
-    description:
-      "A gaming platform featuring discounted titles, top sellers, and genre-based browsing.",
-    href: "",
-    image: "/assets/projects/game-store.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
+    id: 2,
+    name: "Data Science - Edutantr, Banglore",
+    image: "/assets/certificates/edutantr internship2.jpeg",
+    bgImage: "/assets/backgrounds/blanket.jpg",
     frameworks: [
-      { id: 1, name: "Svelte" },
-      { id: 2, name: "Node.js" },
-      { id: 3, name: "MongoDB" },
-      { id: 4, name: "Chakra UI" },
+      { id: 1, name: "Data Analysis" },
+      { id: 2, name: "Exploratory Data Analysis (EDA)" },
+      { id: 3, name: "Data Visualization" },
+      { id: 4, name: "Machine Learning" },
+    ],
+  },
+  {
+    id: 2,
+    name: "Cyber Security - Smark Solutions",
+    image: "/assets/certificates/smark solutions.jpeg",
+    bgImage: "/assets/backgrounds/blanket.jpg",
+    frameworks: [
+      { id: 1, name: "Data Analysis" },
+      { id: 2, name: "Exploratory Data Analysis (EDA)" },
+      { id: 3, name: "Data Visualization" },
+      { id: 4, name: "Machine Learning" },
     ],
   },
 ];
-export const socials = [
-  { name: "Instagram", href: "https://www.instagram.com/ali.sanatidev/reels/" },
+
+export const featuredProjects = [
   {
-    name: "Youtube",
-    href: "https://www.youtube.com/channel/UCZhtUWTtk3bGJiMPN9T4HWA",
+    id: 1,
+    name: "Career Aura AI",
+    description:
+      "An AI-powered resume analyzer that evaluates resumes and provides ATS scores and job matching.",
+    technologies: ["React", "Flask", "Groq API"],
+    liveLink: "https://careeraura-ai.netlify.app",
+    githubLink: "https://github.com/luckwin0602/careeriq-ai.git",
   },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/ali-sanati/" },
-  { name: "GitHub", href: "https://github.com/Ali-Sanati" },
+  {
+    id: 2,
+    name: "AI PDF Assistant",
+    description:
+      "An AI-powered PDF assistant that helps users upload documents, ask questions, and get intelligent answers from PDF content.",
+    technologies: ["Python", "Flask", "Groq API"],
+    liveLink: "https://ai-pdf-assistant.netlify.app",
+    githubLink: "https://github.com/luckwin0602/AI-PDF-Assistant.git",
+  },
+{
+  id: 3,
+  name: "Golden Fish Pickle",
+  description:
+    "A responsive e-commerce website designed to showcase Golden Fish Pickle products with an attractive interface and user-friendly browsing experience.",
+  technologies: ["HTML", "JavaScript", "CSS"],
+  liveLink: "https://goldenfishpickle.netlify.app",
+  githubLink: "https://github.com/luckwin0602/Fish-Pickle.git",
+},
 ];

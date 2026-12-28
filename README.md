@@ -81,11 +81,7 @@ If this helped you build or inspire your own site:
 
 - ⭐ Star this repo
 
-- 📺 [Watch the full walkthrough on YouTube](https://youtu.be/i0229UsdBwc)
-
-- 📬 [Connect on LinkedIn](https://www.linkedin.com/in/ali-sanati)
-
-- 📷 [Follow me on Instagram](https://www.instagram.com/ali.sanatidev/reels/)
+- 📬 [Connect on LinkedIn](https://www.linkedin.com/in/luckwin-rajisha-s/ )
 
 ---
 
